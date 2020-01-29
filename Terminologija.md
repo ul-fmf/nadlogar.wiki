@@ -1,23 +1,23 @@
-### Generator nalog
+## Generator nalog
 
 Program, ki v odvisnosti od parametrov sestavi podatke naloge, npr. `poisci_nicle_polinoma(stopnja_polinoma, max_koeficient)`
 
-### Naloga
+## Naloga
 
 Generator (npr. `poisci_nicle_polinoma`) skupaj s konkretnimi parametri, npr. `stopnja_polinoma = 3`, `max_koeficent = 9`.
 
-### Primer naloge
+## Primer naloge
 
-Tisto, kar za dane parametre vrne generator, npr. `{'polinom': 'x^3 - x`, 'nicle': [-1, 0, 1]}`.
+Tisto, kar za dane parametre vrne generator, npr. `{'polinom': 'x^3 - x', 'nicle': [-1, 0, 1]}`.
 
-### Predloga
+## Predloga
 
 Oblika testa, torej glava šole, točkovalnik, …
 
-### Test
+## Test
 
 Predloga skupaj s seznamom nalog in morebitnimi dodatnimi parametri (datum, seznam učencev, …)
 
-### Nadloga
+## Nadloga
 
 Nekaj, kar zgeneriramo iz testa, torej konkretne naloge za konkretne učence.
